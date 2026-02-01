@@ -1,0 +1,10 @@
+module.exports = {
+  root: true,
+  extends: ["next", "next/core-web-vitals"],
+  parserOptions: {
+    project: "./tsconfig.json",
+  },
+  rules: {
+    "@next/next/no-img-element": "off"
+  }
+};
